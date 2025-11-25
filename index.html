@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bitcoin Price — Webapp Testing</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bitcoin Price (USD)</h1>
+  </header>
+  <main>
+    <div class="card">
+      <div id="price" class="price">—</div>
+      <div id="change" class="change"></div>
+      <div id="updated" class="updated">Last updated: —</div>
+      <div id="error" class="error" role="alert" aria-live="assertive"></div>
+      <div class="controls">
+        <button id="refresh">Refresh</button>
+      </div>
+    </div>
+    <footer>Data provided by CoinGecko API</footer>
+    <script src="js/app.js" defer></script>
+  </main>
+</body>
+</html>
